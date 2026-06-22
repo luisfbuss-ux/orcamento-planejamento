@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "00-ACOMPANHAMENTO DE OBRAS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e518a90f-d187-4165-8de5-a26369eba6c3"
+  }
+}
